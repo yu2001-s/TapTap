@@ -4,7 +4,7 @@
 
 Turn taps on your MacBook's palm rest into useful actions. TapTap is a native macOS menu bar app that recognizes double and triple taps on the left and right sides of the laptop.
 
-[简体中文](README.zh-CN.md) · [MIT License](LICENSE)
+[简体中文](README.zh-CN.md) · [MITNC-1.0 License](LICENSE)
 
 <img src="docs/screenshots/settings-en.png" width="660" alt="TapTap settings in English">
 
@@ -96,4 +96,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and [model training](docs/TRAINING.md).
 
 ## License
 
-[MIT](LICENSE).
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).

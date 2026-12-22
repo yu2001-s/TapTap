@@ -8,4 +8,4 @@ For keyboard changes, test modifier press/release ordering, single keys, Fn, key
 
 Include your macOS version, Mac hardware model, threshold, and steps to reproduce when reporting recognition problems. Share raw recordings only if you have reviewed their metadata and intend to publish them. Do not include signing identities, credentials, or personal action configuration.
 
-Contributions are accepted under the repository's MIT license.
+Contributions are accepted under the repository's MITNC-1.0 license.

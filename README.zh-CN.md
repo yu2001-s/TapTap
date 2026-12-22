@@ -2,7 +2,7 @@
 
 把 MacBook 掌托上的轻敲变成实用动作。TapTap 是原生 macOS 菜单栏 App，可以识别左右掌托的双击和三击。
 
-[English](README.md) · [MIT 许可证](LICENSE)
+[English](README.md) · [MITNC-1.0 许可证](LICENSE)
 
 ## 功能
 
